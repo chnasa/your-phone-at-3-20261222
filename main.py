@@ -5,10 +5,11 @@ Writes the single entry line to /output/entry.txt deterministically.
 
 import os
 
-# Champion after the internal pairwise tournament: the payoff
-# ("while holding me") lands in the final words, 134 of 140 characters.
+# Champion after the internal pairwise tournament, revised after the
+# judge panel asked for a clearer dying voice: "fading fast" up front,
+# payoff ("while holding me") in the final words, 136 of 140 characters.
 LINE = (
-    "At 3%, my final wish is that you panic exactly as hard as you did "
+    "At 3% and fading fast, my final wish is that you panic like you did "
     "at 100% when you couldn't find me for nine seconds while holding me."
 )
 
